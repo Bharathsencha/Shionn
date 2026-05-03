@@ -1,0 +1,20 @@
+func main() {
+    let x = 10
+    let y = 20
+    let result = x + y
+    let distance = abs(0 - result)
+    let root = sqrt(81.0)
+    let squared = pow(3.0, 2.0)
+    let name = str_concat("shi", "onn")
+    assert(x == 10)
+    assert(result == 30, "addition should work")
+    assert(distance == 30, "abs should work")
+    assert(min(2, 5) == 2, "min should work")
+    assert(max(2, 5) == 5, "max should work")
+    assert(root == 9.0, "sqrt should work")
+    assert(squared == 9.0, "pow should work")
+    assert(len(name) == 6, "string length should work")
+    assert(str_eq(name, "shionn"), "string equality should work")
+    print("result", result)
+    print("name", name)
+}

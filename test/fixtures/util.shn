@@ -1,0 +1,11 @@
+func hidden() {
+    return 1
+}
+
+export func imported_value() {
+    return 7
+}
+
+export func add_bonus(value: int, bonus: int): int {
+    return value + bonus
+}

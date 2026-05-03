@@ -1,0 +1,15 @@
+2026-05-01
+
+- Completed basic user-defined function parameters in the parser and LLVM codegen.
+- Added optional function return type parsing and return codegen based on declared type.
+- Added argument count/type checks for user function calls.
+- Enforced `let mut` for assignments so immutable locals cannot be reassigned.
+- Added a smoke test for imported functions with parameters.
+
+2026-05-01
+
+- Moved generated object files into `obj/`.
+- Updated the Makefile to compile bootstrap C objects into `obj/` and link from there.
+- Updated Shionn object emission so compiled `.shn` programs write objects under `obj/`.
+- Cleaned documentation so `bin/` is described as executable/log output, not object storage.
+- Ignored generated `bin/`, `obj/`, and `llvm/` directories in Git.

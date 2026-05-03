@@ -1,0 +1,38 @@
+import "fixtures/util.shn"
+
+func main() {
+    let x, y, z = 10, 20.2, "joe"
+    assert(x == 10, "multi assign int")
+    assert(y == 20.2, "multi assign float")
+    assert(str_eq(z, "joe"), "multi assign string")
+
+    let mut total: int = 0
+    for (let mut i: int = 0; i < 5; i++) {
+        total += i
+    }
+    assert(total == 10, "for loop should sum")
+
+    if total == 0 {
+        assert(0, "if branch should not run")
+    } else if total == 10 {
+        total = add_bonus(total, imported_value())
+    } else {
+        assert(0, "else branch should not run")
+    }
+    assert(total == 17, "else if and import should work")
+
+    let mut matched: int = 0
+    switch total {
+        case 16 {
+            matched = 1
+            break
+        }
+        case 17 {
+            matched = 2
+            break
+        }
+    }
+    assert(matched == 2, "switch case should match")
+
+    print("control", total, matched)
+}
